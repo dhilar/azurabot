@@ -1,0 +1,23 @@
+{
+  "netflix": {
+    "name": "Netflix Premium",
+    "emoji": "🎬",
+    "category": "Streaming",
+    "aliases": ["nf", "netflix", "nflx"],
+    "snk": "• Garansi 30 hari\n• Tidak bisa ganti profil\n• Tidak share password",
+    "variants": {
+      "1bulan": { "price": 25000, "stock": 10, "desc": "Akun sharing 1 bulan" },
+      "3bulan": { "price": 65000, "stock": 5, "desc": "Akun sharing 3 bulan" }
+    }
+  },
+  "spotify": {
+    "name": "Spotify Premium",
+    "emoji": "🎵",
+    "category": "Streaming",
+    "aliases": ["sp", "spot"],
+    "snk": "• Garansi 30 hari\n• Family plan",
+    "variants": {
+      "1bulan": { "price": 15000, "stock": 20, "desc": "Family member 1 bulan" }
+    }
+  }
+}
